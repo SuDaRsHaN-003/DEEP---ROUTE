@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ticket Classifier</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Helvetica Neue', sans-serif;
+      background: linear-gradient(to bottom, #fdfbfb, #1385be);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .form-box {
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+      max-width: 600px;
+      width: 100%;
+    }
+    h2 {
+      color: #444;
+      margin-bottom: 25px;
+    }
+    textarea {
+      width: 100%;
+      height: 140px;
+      font-size: 1rem;
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      resize: vertical;
+    }
+    button {
+      margin-top: 20px;
+      background-color: #008CBA;
+      border: none;
+      padding: 12px 20px;
+      color: white;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+    button:hover {
+      background-color: #006f95;
+    }
+  </style>
+</head>
+<body>
+  <div class="form-box">
+    <h2>Describe Your Complaint</h2>
+    <form action="/predict" method="POST">
+      <textarea name="desc" placeholder="e.g. AC is making strange noises..."></textarea>
+      <button type="submit">Analyze</button>
+    </form>
+  </div>
+</body>
+</html>
