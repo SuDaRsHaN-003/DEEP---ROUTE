@@ -5,7 +5,7 @@ from collections import Counter
 from sklearn.preprocessing import LabelEncoder
 
 DATA_PATH  = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
-RAW_CSV    = os.path.join(DATA_PATH, "Tvs_Dataset_Cleaned.csv")
+RAW_CSV    = os.path.join(DATA_PATH, "{file_name}.csv")
 PICKLE_OUT = os.path.join(DATA_PATH, "preprocessor.pkl")
 MIN_FREQ   = 1
 
