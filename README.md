@@ -68,7 +68,7 @@ data/
 └── category_model.pt
 ```
 
-To rebuild the models instead, provide `data/Tvs_Dataset_Cleaned.csv` with the required columns described below. The preprocessing, split, and training scripts generate the intermediate files and model weights in `data/`. The dataset and trained files are not downloaded automatically, so obtain or create them separately before running the relevant commands.
+To rebuild the models instead, provide `data/{file_name}.csv` with the required columns described below. The preprocessing, split, and training scripts generate the intermediate files and model weights in `data/`. The dataset and trained files are not downloaded automatically, so obtain or create them separately before running the relevant commands.
 
 ## Run the web app
 
@@ -82,7 +82,7 @@ Open the local address printed by Flask in your browser, enter a complaint descr
 
 ## Train and evaluate the models
 
-The source CSV must be placed at `data/Tvs_Dataset_Cleaned.csv` and contain `ProblemDescription`, `CallCategory`, `ComplaintDetail`, and `ComplaintCategory` columns. Then run these commands from the repository root in order:
+The source CSV must be placed at `data/{file_name}.csv` and contain `ProblemDescription`, `CallCategory`, `ComplaintDetail`, and `ComplaintCategory` columns. Then run these commands from the repository root in order:
 
 ```bash
 python Preprocessing.py
