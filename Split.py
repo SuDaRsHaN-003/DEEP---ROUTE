@@ -6,7 +6,7 @@ import pandas as pd
 
 # ─── Config ─────────────────────────────────────────────────────────────────────
 DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
-RAW_CSV     = os.path.join(DATA_PATH,  "Tvs_Dataset_Cleaned.csv")
+RAW_CSV     = os.path.join(DATA_PATH,  "{file_name}.csv")
 PREPICKLE   = os.path.join(DATA_PATH, "preprocessor.pkl")
 SPLIT_OUT   = os.path.join(DATA_PATH, "data_splits.pt")
 
